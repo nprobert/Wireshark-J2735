@@ -8,7 +8,7 @@ set -e
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 cd "$SCRIPT_DIR"
 
-export WIRESHARK_VERSION_EXTRA=-J2735-20240916
+export WIRESHARK_VERSION_EXTRA=-J2735-20260630
 
 # Build Lua 5.3 if not already present.
 # Fedora 43+ ships Lua 5.4 which has breaking API changes that Wireshark
